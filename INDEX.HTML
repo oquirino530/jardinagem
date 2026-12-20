@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Roçagem, podas, corte de plantas e capina em Cruzeiro do Oeste. Solicite seu orçamento!">
+    <meta name="theme-color" content="#1f5139">
+
+    <title>Gabriel Jardinagem | Cruzeiro do Oeste</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="top">
+        <a class="brand" href="#inicio" aria-label="Ir para o início">
+            <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img">
+                    <path d="M24 40V20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M24 29C14.5 28.5 9.5 22 10 12.5C19.5 12 25.5 17.5 24 29Z" fill="currentColor"/>
+                    <path d="M24.5 24C25.5 15 31.5 10 39.5 10.5C39 19 33.5 24.5 24.5 24Z" fill="#CFE38A"/>
+                    <path d="M24 34C18.5 33.5 15 30.5 13.5 26.5C19 25.5 23 28 24 34Z" fill="#79A85D"/>
+                </svg>
+            </span>
+            <span class="brand-name">
+                <strong>Gabriel</strong>
+                <small>Jardinagem</small>
+            </span>
+        </a>
+
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#servicos">Serviços</a>
+            <a href="#trabalhos">Trabalhos</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <a class="btn btn-small" href="https://wa.me/5544998306096" target="_blank" rel="noopener noreferrer">
+            Fazer orçamento
+        </a>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Gabriel Jardinagem</p>
+                <h1 id="hero-title">Seu espaço limpo, bonito e bem cuidado!</h1>
+                <p>
+                    Cuidar do seu terreno não precisa ser uma preocupação.
+                    Trabalho com dedicação e capricho para deixar sua área
+                    externa organizada e bem apresentada.
+                </p>
+
+                <div class="actions">
+                    <a class="btn" href="https://wa.me/5544998306096?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">
+                        Solicitar orçamento
+                    </a>
+                </div>
+
+                <small>Atendimento em Cruzeiro do Oeste e região.</small>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                     alt="Jardim e gramado bem cuidados"
+                     fetchpriority="high">
+            </div>
+        </section>
+
+        <section id="servicos" class="section" aria-labelledby="services-title">
+            <header class="section-heading">
+                <p class="eyebrow">O que eu faço</p>
+                <h2 id="services-title">Meus serviços</h2>
+                <p class="intro">
+                    Soluções para manter seu terreno e sua área externa
+                    limpos, organizados e bem cuidados.
+                </p>
+            </header>
+
+            <div class="cards">
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">🌱</span>
+                    <h3>Roçagem</h3>
+                    <p>Roçagem de terrenos, quintais e gramados.</p>
+                </article>
+
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">🌳</span>
+                    <h3>Podas</h3>
+                    <p>Poda de plantas e arbustos para manutenção.</p>
+                </article>
+
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">🌿</span>
+                    <h3>Corte de plantas</h3>
+                    <p>Corte e manutenção de plantas existentes.</p>
+                </article>
+
+                <article class="service-card">
+                    <span class="service-icon" aria-hidden="true">🪴</span>
+                    <h3>Capina</h3>
+                    <p>Capina manual com enxada em áreas externas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="trabalhos" class="section gallery" aria-labelledby="gallery-title">
+            <header class="section-heading">
+                <p class="eyebrow">Resultados</p>
+                <h2 id="gallery-title">Antes e depois</h2>
+                <p class="intro">Confira os resultados dos serviços realizados.</p>
+            </header>
+
+            <div class="photo-grid">
+                <img src="https://images.unsplash.com/photo-1599685315640-3c9a9e9b7b7a?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                     alt="Área externa após manutenção"
+                     loading="lazy">
+                <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                     alt="Plantas cuidadas"
+                     loading="lazy">
+                <img src="https://images.unsplash.com/photo-1598902108854-10e335adac99?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                     alt="Jardim aparado e organizado"
+                     loading="lazy">
+            </div>
+
+            <p class="note">Fotos ilustrativas. Adicione fotos reais dos seus trabalhos.</p>
+        </section>
+
+        <section id="sobre" class="about" aria-labelledby="about-title">
+            <div class="about-copy">
+                <p class="eyebrow">Sobre mim</p>
+                <h2 id="about-title">Dedicação em cada serviço!</h2>
+                <p>
+                    Meu nome é Gabriel e trabalho com jardinagem,
+                    oferecendo serviços de roçagem, podas, corte
+                    e manutenção de plantas e capina com enxada.
+                </p>
+                <p>
+                    Meu compromisso é atender cada cliente com
+                    responsabilidade, dedicação e capricho,
+                    buscando sempre entregar um excelente resultado.
+                </p>
+                <a class="btn" href="https://wa.me/5544998306096" target="_blank" rel="noopener noreferrer">
+                    Converse comigo
+                </a>
+            </div>
+
+            <div class="about-highlight" aria-label="Diferenciais do serviço">
+                <strong>Atendimento cuidadoso</strong>
+                <span>Responsabilidade e pontualidade</span>
+                <span>Serviço personalizado</span>
+                <span>Cruzeiro do Oeste e região</span>
+            </div>
+        </section>
+
+        <section class="section pricing" aria-labelledby="pricing-title">
+            <header class="section-heading">
+                <p class="eyebrow">Orçamento</p>
+                <h2 id="pricing-title">Preços justos e personalizados</h2>
+                <p class="intro">
+                    Cada serviço possui suas particularidades.
+                    O orçamento é realizado conforme o tamanho da área,
+                    as condições do terreno e o trabalho necessário.
+                </p>
+            </header>
+
+            <a class="btn" href="https://wa.me/5544998306096?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">
+                Solicitar meu orçamento
+            </a>
+        </section>
+
+        <section id="contato" class="contact" aria-labelledby="contact-title">
+            <div>
+                <p class="eyebrow">Fale comigo</p>
+                <h2 id="contact-title">Vamos cuidar do seu espaço?</h2>
+                <p>Entre em contato agora mesmo e solicite seu orçamento sem compromisso!</p>
+                <a class="btn light" href="https://wa.me/5544998306096" target="_blank" rel="noopener noreferrer">
+                    Chamar no WhatsApp
+                </a>
+            </div>
+
+            <address class="contact-info">
+                <strong>Gabriel Jardinagem</strong>
+                <span>Cruzeiro do Oeste - Paraná</span>
+                <a href="tel:+5544998306096">(44) 99830-6096</a>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Gabriel Jardinagem. Todos os direitos reservados.</p>
+        <a href="admin">Área administrativa</a>
+    </footer>
+
+    <a class="float" href="https://wa.me/5544998306096" target="_blank" rel="noopener noreferrer" aria-label="Chamar Gabriel no WhatsApp">
+        WhatsApp
+    </a>
+</body>
+</html>
